@@ -1,0 +1,12 @@
+{
+    "name": "qcovery/findex",
+    "description": "Changes of index fields to make VuFind work with K10plus/Findex.",
+    "type": "qcovery-module",
+    "require": {
+        "php": ">=7.3",
+        "qcovery/vufind-composer-installer-plugin": "^1.0.0"
+    },
+    "extra": {
+        "moduleName": "Findex"
+    }
+}
