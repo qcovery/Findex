@@ -2,6 +2,8 @@
 
 namespace Findex\RecordDriver;
 
+use VuFind\RecordDriver\SolrDefault;
+
 class SolrMarc extends \RecordDriver\RecordDriver\SolrMarc
 {
     /**
